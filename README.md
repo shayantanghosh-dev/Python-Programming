@@ -1,7 +1,3 @@
-Here’s a clean, professional, and structured **README.md** you can directly use or slightly customize for your GitHub repository:
-
----
-
 # Python Programming – 90 Days Consistency Journey
 
 ## Overview

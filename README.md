@@ -1,5 +1,7 @@
 <h1 align="center">Python Programming</h1>
 <p align="center"><b>90-day data structures and algorithms practice journal</b></p>
+<p align="center"><a href="https://docs.python.org/3/"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/></a> <a href="https://leetcode.com/problemset/"><img src="https://img.shields.io/badge/LeetCode_Practice-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode Practice"/></a> <a href="https://github.com/shayantanghosh-dev/Python-Programming"><img src="https://img.shields.io/badge/PDF_Archive-535E6D?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="PDF Archive"/></a></p>
+<p align="center"><a href="#learning-workflow">Learning workflow</a> · <a href="#practice-index">Practice index</a> · <a href="#scope-and-attribution">Scope</a></p>
 
 A chronological collection of documented Python problem-solving exercises, primarily based on LeetCode practice. The repository contains **90 PDF records**. It is a learning archive, not a deployed application or executable test suite.
 
